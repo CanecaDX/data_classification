@@ -1,4 +1,4 @@
-public class Progression {
+abstract class Progression {
  
     protected long first;
     protected long curr;
@@ -12,5 +12,10 @@ public class Progression {
         return curr = first;
     }
 
-    protected abstract void printProgression(int n)
+    protected long nextValue(){
+        return curr++;
+    }
+
+    protected abstract void printProgression(int n);
+
 }
