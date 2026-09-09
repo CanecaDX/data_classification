@@ -9,7 +9,7 @@ public class Progression {
     }
 
     protected long firstValue(){
-        return curr = 
+        return curr = first;
     }
 
     protected abstract void printProgression(int n)
